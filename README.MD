@@ -11,9 +11,9 @@
 
 | 超商 | 檔名前綴 | 筆數 | 更新日期 | 爬蟲 | 資料來源 |
 | --- | --- | --- | --- | --- | --- |
-| 7-ELEVEN | `stores` | 7399 | 2026/12/28 | `711.py` | ibon 門市查詢 |
-| 全家 | `stores-familymart` | 4547 | 2026/12/28 | `familymart.py` | 全家店鋪地圖 api.map.com.tw |
-| 萊爾富 | `stores-hilife` | 1857 | 2026/12/28 | `hilife.py` | 萊爾富官網 webapi |
+| 7-ELEVEN | `stores` | 7402 | 2026/12/29 | `711.py` | ibon 門市查詢 |
+| 全家 | `stores-familymart` | 4548 | 2026/12/29 | `familymart.py` | 全家店鋪地圖 api.map.com.tw |
+| 萊爾富 | `stores-hilife` | 1855 | 2026/12/29 | `hilife.py` | 萊爾富官網 webapi |
 | OK超商 | `stores-okmart` | 371 | 2026/12/16 | `okmart.py` | OK超商官網門市查詢（含 OK mini） |
 
 ## Project Structure
